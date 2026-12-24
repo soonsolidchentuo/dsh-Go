@@ -27,7 +27,7 @@ export async function shortcutFixture(t, options = {}) {
     pathToFileURL(resolve(repo, 'runtime/tests/ohos/entry-ability-fixture.mjs')).href);
   const root = await fsp.mkdtemp(resolve(os.tmpdir(), 'dsh-shortcut-'));
   const context = { filesDir: root + '/files', cacheDir: root + '/cache', tempDir: root + '/temp',
-    abilityInfo: { bundleName: 'ccchimneyyy.dsh.go', moduleName: 'entry', name: 'EntryAbility' } };
+    abilityInfo: { bundleName: 'com.tuo.dshgo', moduleName: 'entry', name: 'EntryAbility' } };
   for (const path of [context.filesDir, context.cacheDir, context.tempDir]) await fsp.mkdir(path);
   const calls = [], channels = [], events = [], objects = [], fds = new Set(), opt = { ...options };
   let kitLoads = 0;

@@ -52,7 +52,7 @@ test('system confirmation gates the reply/event; own app Want, Unicode label and
   assert.equal(checked.label, '😀'.repeat(24));
   assert.match(checked.id, /^picture:[0-9]{13}-[0-9a-f]{32}$/);
   assert(Buffer.byteLength(checked.id) <= 63);
-  assert.deepEqual(JSON.parse(JSON.stringify(checked.want)), { bundleName: 'ccchimneyyy.dsh.go', moduleName: 'entry', abilityName: 'EntryAbility' });
+  assert.deepEqual(JSON.parse(JSON.stringify(checked.want)), { bundleName: 'com.tuo.dshgo', moduleName: 'entry', abilityName: 'EntryAbility' });
   assert.equal(checked.background, ''); assert(checked.stored.byteLength <= 100000);
   assert(checked.foreground.startsWith(iconRoot(f) + '/'));
   assert(f.calls.filter(c => c[0] === 'write').length > 1);
